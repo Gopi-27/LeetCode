@@ -1,5 +1,6 @@
 class Solution {
 public:
+    // isValid Function Can be optimised, with Vismask for left diagonal,righdiagonal, and  Vismaks for column as well
     bool isValid(vector<string>& Board,int i,int j){
         for(int r = i - 1; r >= 0; r--)if(Board[r][j] == 'Q')return false;
         for(int r = i - 1,c = j + 1; r >= 0 && c < Board.size(); c++,r--)if(Board[r][c] == 'Q')return false;
